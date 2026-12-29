@@ -1,0 +1,6 @@
+{
+  "name": "Rooftop Jetpack Smash",
+  "description": "A 3D WebGL rooftop action arena game with jetpack combat, procedural PBR materials, FSM enemy bots, mobile touch controls, and Web Audio synthesis in a single self-contained HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
